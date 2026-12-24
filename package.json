@@ -1,0 +1,20 @@
+{
+  "name": "cliprelay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env bot/index.js",
+    "test": "node --test",
+    "check": "node --check bot/index.js && node --check worker/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+name = "cliprelay"
+main = "worker/index.js"
+compatibility_date = "2026-12-24"
+
+[vars]
+PUBLIC_URL = "https://medal.itzfisher.org"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cliprelay"
+database_id = "REPLACE_WITH_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[routes]]
+pattern = "medal.itzfisher.org"
+custom_domain = true
