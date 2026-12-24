@@ -8,7 +8,7 @@ PUBLIC_URL = "https://medal.itzfisher.org"
 [[d1_databases]]
 binding = "DB"
 database_name = "cliprelay"
-database_id = "REPLACE_WITH_DATABASE_ID"
+database_id = "3b4242ef-ebcb-4110-8aa4-df7753d12128"
 migrations_dir = "migrations"
 
 [[routes]]
