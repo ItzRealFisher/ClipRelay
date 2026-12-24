@@ -2,7 +2,7 @@
 
 ClipRelay automatically transforms long Medal clip URLs into clean, shareable links using medal.itzfisher.org. Simply paste a clip, get a shortened link, and share it anywhere.
 
-## v1.0.0
+## v1.0.1
 
 - Paste HTTPS Medal clip links in one Discord channel, or use `/shorten url [alias]`.
 - Six-character generated codes, custom aliases, duplicate detection and `/stats code`.
@@ -42,7 +42,7 @@ Enter the secret when prompted. The included custom domain configuration require
 
 ## 3. LiteByte
 
-Upload or clone this repository into a Node.js server (22.13+). Place .env in the server root. Install dependencies with `npm install --omit=dev`, then start using `npm start`. Commands register to the configured guild on startup. Automatic shortening runs only in CLIP_CHANNEL_ID; slash commands work throughout that guild subject to configured roles.
+Upload or clone this repository into a Node.js server (22.13+). Place .env in the server root. Install dependencies with `npm install --omit=dev`, then start using `npm start`. Alternatively, set LiteByte's startup file to `bot/index.js`, Git repository to `https://github.com/ItzRealFisher/ClipRelay.git`, branch to `main`, and enable Git updates on startup. The bot loads the root `.env` automatically, so no additional arguments are needed. Back up `.env` before reinstalling, since a fresh clone may replace files. Commands register to the configured guild on startup. Automatic shortening runs only in CLIP_CHANNEL_ID; slash commands work throughout that guild subject to configured roles.
 
 ## 4. Verify
 

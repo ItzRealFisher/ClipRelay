@@ -1,13 +1,13 @@
 {
   "name": "cliprelay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=22.13.0"
   },
   "scripts": {
-    "start": "node --env-file-if-exists=.env bot/index.js",
+    "start": "node bot/index.js",
     "test": "node --test",
     "check": "node --check bot/index.js && node --check worker/index.js"
   },

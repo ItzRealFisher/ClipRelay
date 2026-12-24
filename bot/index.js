@@ -1,6 +1,13 @@
 import { Client, GatewayIntentBits, Events, SlashCommandBuilder, MessageFlags } from 'discord.js';
 import { findMedalLinks, parseMedal, isAlias } from '../shared/medal.js';
 
+// LiteByte launches this file directly; resolve .env relative to the repository root.
+try {
+  process.loadEnvFile(new URL('../.env', import.meta.url));
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+
 const { DISCORD_TOKEN, DISCORD_GUILD_ID, CLIP_CHANNEL_ID, API_KEY, WORKER_URL } = process.env;
 for (const [key, value] of Object.entries({DISCORD_TOKEN, DISCORD_GUILD_ID, CLIP_CHANNEL_ID, API_KEY, WORKER_URL})) {
   if (!value) throw new Error('Missing environment variable: ' + key);
